@@ -1,0 +1,14 @@
+# Read from the PR base branch. Credentials must stay in GitHub Actions secrets.
+provider: openai
+language: en
+max_comments: 8
+min_severity: minor
+min_confidence: 0.65
+incremental: true
+ignore_paths:
+  - "**/build/**"
+  - "**/.gradle/**"
+  - "**/gradle/wrapper/gradle-wrapper.jar"
+  - "**/*.lock"
+  - "**/generated/**"
+  - "**/vendor/**"
